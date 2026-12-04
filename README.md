@@ -20,7 +20,7 @@ Here are some ideas to get you started:
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
 ## 📌 About Me
-- 💡 <em>✏️ A sentence about you and what you do.</em>
+- 💡 <em>✏️ Hi, I'm Ayan! I'm a CSE student who loves building things with Java and Spring Boot. When I'm not coding, I'm usually planning my next project or learning something new to make my code cleaner and my apps better.</em>
 
 
 ## 📊 GitHub Stats & Trophies
