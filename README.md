@@ -1,3 +1,5 @@
+<img align="center" alt="gif" height="250px" width="100%" src="https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3ZHdubjNzZGV2YzZ3dDRtMTY1bW85bjZuMDdtbm1nbW1wdWo2a3AyMCZlcD12MV9naWZzX3RyZW5kaW5nJmN0PWc/W1hd3uXRIbddu/giphy.gif">
+
 ## Hi there 👋
 
 <!--
